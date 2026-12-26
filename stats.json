@@ -1,0 +1,44 @@
+{
+ "repo": "16000-ireland-apis-for-agents-by-agentpopulation",
+ "title": "Ireland API endpoints",
+ "kind": "country",
+ "snapshot": "2026-12",
+ "run": "December 2026 run",
+ "rows": 16282,
+ "unique_urls": 16282,
+ "services": 112,
+ "formats": {
+  "csv": 25,
+  "json": 16240,
+  "xml": 4,
+  "geojson": 13
+ },
+ "categories": {
+  "Navigation & Geo/Maps": 12069,
+  "Government & Open Data": 2962,
+  "Transport & Mobility": 500,
+  "Maritime": 216,
+  "Statistics & Economy": 191,
+  "Environment": 154,
+  "Hydrology & Oceans": 100,
+  "Energy": 57,
+  "Health": 18,
+  "Weather & Climate": 15
+ },
+ "tested_range": {
+  "min": "2026-12-16",
+  "max": "2026-12-26"
+ },
+ "selection_rule": "rows where `country` is `IE` (the country code of the host, or the region the ArcGIS Online organisation gives for itself)",
+ "files": [
+  {
+   "name": "data/Ireland_API_Endpoints_AgentPopulation_part01.csv.gz",
+   "rows": 16282
+  }
+ ],
+ "run_totals": {
+  "tested": 7881313,
+  "passed": 6412717,
+  "empty": 363870
+ }
+}
